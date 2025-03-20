@@ -2,15 +2,8 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace refactor;
 
-public class Calculator
+public class Calculator(decimal value)
 {
-    private decimal _value;
-
-    public Calculator(decimal startValue)
-    {
-        _value = startValue;
-    }
-
     public decimal Run(CalcType calcType, decimal input)
     {
         throw new NotImplementedException();
