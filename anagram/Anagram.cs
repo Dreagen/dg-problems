@@ -2,6 +2,9 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 public static class Anagram
 {
+    /**
+     * Words only contain lower case letters
+     */
     public static bool IsAnagram(string word1, string word2)
     {
         throw new NotImplementedException();
@@ -14,8 +17,8 @@ public class AnagramTests
     [TestMethod]
     public void Test1()
     {
-        string word1 = "abc";
-        string word2 = "cba";
+        string word1 = "agz";
+        string word2 = "zga";
 
         Assert.IsTrue(Anagram.IsAnagram(word1, word2));
     }
