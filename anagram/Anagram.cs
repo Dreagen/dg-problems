@@ -70,4 +70,14 @@ public class AnagramTests
         Assert.IsFalse(Anagram.IsAnagram(word1, word2));
         Assert.IsFalse(Anagram.IsAnagram(word2, word1));
     }
+
+    [TestMethod]
+    public void Test7()
+    {
+        string word1 = "aab";
+        string word2 = "abb";
+
+        Assert.IsFalse(Anagram.IsAnagram(word1, word2));
+        Assert.IsFalse(Anagram.IsAnagram(word2, word1));
+    }
 }
