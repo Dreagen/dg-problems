@@ -1,6 +1,6 @@
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 
-namespace refactor;
+namespace calculator;
 
 public class Calculator(decimal value)
 {
