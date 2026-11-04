@@ -2,8 +2,12 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace calculator;
 
-public class Calculator(decimal value)
+public class Calculator
 {
+    public Calculator(decimal value)
+    {
+    }
+
     public decimal Run(CalcType calcType, decimal input)
     {
         throw new NotImplementedException();

@@ -1,4 +1,7 @@
+using System.Text.Json;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+
+namespace Anagram;
 
 public static class Anagram
 {
@@ -17,8 +20,8 @@ public class AnagramTests
     [TestMethod]
     public void Test1()
     {
-        string word1 = "agz";
-        string word2 = "zga";
+        const string word1 = "agz";
+        const string word2 = "zga";
 
         Assert.IsTrue(Anagram.IsAnagram(word1, word2));
     }
@@ -26,8 +29,8 @@ public class AnagramTests
     [TestMethod]
     public void Test2()
     {
-        string word1 = "anagram";
-        string word2 = "nagaram";
+        const string word1 = "anagram";
+        const string word2 = "nagaram";
 
         Assert.IsTrue(Anagram.IsAnagram(word1, word2));
     }
@@ -35,8 +38,8 @@ public class AnagramTests
     [TestMethod]
     public void Test3()
     {
-        string word1 = "anagram";
-        string word2 = "anagrm";
+        const string word1 = "anagram";
+        const string word2 = "anagrm";
 
         Assert.IsFalse(Anagram.IsAnagram(word1, word2));
         Assert.IsFalse(Anagram.IsAnagram(word2, word1));
@@ -45,8 +48,8 @@ public class AnagramTests
     [TestMethod]
     public void Test4()
     {
-        string word1 = "";
-        string word2 = "";
+        const string word1 = "";
+        const string word2 = "";
 
         Assert.IsTrue(Anagram.IsAnagram(word1, word2));
     }
@@ -54,8 +57,8 @@ public class AnagramTests
     [TestMethod]
     public void Test5()
     {
-        string word1 = "";
-        string word2 = "a";
+        const string word1 = "";
+        const string word2 = "a";
 
         Assert.IsFalse(Anagram.IsAnagram(word1, word2));
         Assert.IsFalse(Anagram.IsAnagram(word2, word1));
@@ -64,8 +67,8 @@ public class AnagramTests
     [TestMethod]
     public void Test6()
     {
-        string word1 = "a";
-        string word2 = "aa";
+        const string word1 = "a";
+        const string word2 = "aa";
 
         Assert.IsFalse(Anagram.IsAnagram(word1, word2));
         Assert.IsFalse(Anagram.IsAnagram(word2, word1));
@@ -74,8 +77,8 @@ public class AnagramTests
     [TestMethod]
     public void Test7()
     {
-        string word1 = "aab";
-        string word2 = "abb";
+        const string word1 = "aab";
+        const string word2 = "abb";
 
         Assert.IsFalse(Anagram.IsAnagram(word1, word2));
         Assert.IsFalse(Anagram.IsAnagram(word2, word1));
